@@ -4,7 +4,7 @@ Build a car your way, then find out whether it is actually fast.
 
 Choose an engine, gearbox, chassis and the rest of the hardware, dress it in a body design, and race the result against well-known real cars. Everything is calculated in your browser.
 
-**Live site:** `https://USERNAME.github.io/CustomCarBuilder/`
+**Live site:** https://aminsajedii.github.io/CustomCarBuilder/
 
 ## What you can do
 
